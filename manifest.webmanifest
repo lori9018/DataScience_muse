@@ -1,0 +1,16 @@
+{
+  "name": "DenQ來了 影片數據儀表板",
+  "short_name": "DenQ儀表板",
+  "description": "DenQ來了 2,708 支不重覆影片的觀看數據儀表板：排行榜、分布、主題分析與相關性。",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1013",
+  "theme_color": "#d92323",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
